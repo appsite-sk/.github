@@ -3,7 +3,11 @@
 
 <br><br>
 
-[Website](https://www.appsite.sk/) [LinkedIn](https://www.linkedin.com/company/appsite-sk/) [X](https://x.com/appsitesk) [YouTube](https://www.youtube.com/@appsitesk) [Email](mailto:info@appsite.sk)
+<a href="https://www.appsite.sk/"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-website.png" alt="Website — appsite.sk" width="112" height="36"></a>
+<a href="https://www.linkedin.com/company/appsite-sk/"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-linkedin.png" alt="LinkedIn — Appsite" width="116" height="36"></a>
+<a href="https://x.com/appsitesk"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-x.png" alt="X — @appsitesk" width="65" height="36"></a>
+<a href="https://www.youtube.com/@appsitesk"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-youtube.png" alt="YouTube — @appsitesk" width="114" height="36"></a>
+<a href="mailto:info@appsite.sk"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-email.png" alt="Email — info@appsite.sk" width="96" height="36"></a>
 
 </div>
 
