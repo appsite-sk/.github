@@ -23,15 +23,15 @@
 
 ## What we open-source
 
-Beyond client work, we build and share **free, practical tools** — not only for enterprises, but for **everyday people and small teams**. Our public repositories focus on three areas:
+Beyond client work, we're preparing **free, practical tools** — not only for enterprises, but for **everyday people and small teams**. Our public repositories will focus on three areas:
 
-| Area | What you'll find here |
-| --- | --- |
+| Area | What's coming |
+| :--- | :--- |
 | 🛡️ **Cybersecurity** | Practical tools and guides that help ordinary people and small businesses stay safe online. |
 | 📈 **Digital marketing** | Lightweight utilities that make everyday marketing simpler, cleaner and measurable. |
 | 🤖 **AI for everyone** | Approachable AI solutions that solve real, ordinary problems — useful, not hype. |
 
-> New repositories land here over time and get pinned below as they go public. Star what's useful to you. ⭐
+> First repositories land soon and get pinned here as they go public. Star what's useful to you. ⭐
 
 ---
 
@@ -43,11 +43,31 @@ Beyond client work, we build and share **free, practical tools** — not only fo
 
 ---
 
-## Explore
+## Work with us
 
-- 🌐 **Website** — [www.appsite.sk](https://www.appsite.sk/)
-- 📰 **Insights** — NIS2, DORA and the AI Act, explained on our [blog](https://www.appsite.sk/en/blog)
-- 📬 **Work with us** — [info@appsite.sk](mailto:info@appsite.sk)
+The first step is always an **intro call — not a sales pitch.**
+
+- ⏱️ **We reply within one business day.**
+- 🧭 You leave with a **clear recommendation** on what to do — and whether to do it at all.
+- 🧾 If the honest answer is *"buy nothing"*, we'll tell you.
+
+<div align="center">
+
+### → [**Book an intro call**](https://www.appsite.sk/en/contact)
+
+</div>
+
+---
+
+## You see it first 🤝
+
+Most people here are **developers** — which means you spot the mess before anyone. The **NIS2 / DORA scramble**. The **AI pilot that never ships**. The **vendor leadership can't say no to**. The project quietly drifting.
+
+From your seat you usually can't fix the org, compliance and vendor side of it — and honestly, it's not your job. **It's ours.**
+
+Point the right person our way. If it turns into an engagement, there's a **fair thank-you for you** — agreed individually, no fine print. One less mess on your plate; we do what we do best.
+
+**→ Introductions welcome at [info@appsite.sk](mailto:info@appsite.sk)**
 
 ---
 
