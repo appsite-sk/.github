@@ -53,7 +53,7 @@ The first step is always an **intro call — not a sales pitch.**
 
 <div align="center">
 
-### → [**Book an intro call**](https://www.appsite.sk/en/contact)
+<a href="https://www.appsite.sk/en/contact"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/button-intro-call.svg" alt="Book an intro call" width="280" height="56"></a>
 
 </div>
 
