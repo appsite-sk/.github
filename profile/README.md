@@ -3,7 +3,7 @@
 
 <br><br>
 
-<a href="https://www.appsite.sk/"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-website.png" alt="Website — appsite.sk" width="112" height="36"></a>
+<a href="https://www.appsite.sk/en"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-website.png" alt="Website — appsite.sk" width="112" height="36"></a>
 <a href="https://www.linkedin.com/company/appsite-sk/"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-linkedin.png" alt="LinkedIn — Appsite" width="116" height="36"></a>
 <a href="https://x.com/appsitesk"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-x.png" alt="X — @appsitesk" width="65" height="36"></a>
 <a href="https://www.youtube.com/@appsitesk"><img src="https://raw.githubusercontent.com/appsite-sk/.github/main/profile/badge-youtube.png" alt="YouTube — @appsitesk" width="114" height="36"></a>
@@ -21,17 +21,17 @@
 
 ---
 
-## What we open-source
+## Open-source tools in development
 
-Beyond client work, we're preparing **free, practical tools** — not only for enterprises, but for **everyday people and small teams**. Our public repositories will focus on three areas:
+Alongside client work, we're developing **free, practical tools** for **individuals, small teams and businesses**. Our planned open-source work focuses on three areas:
 
-| Area | What's coming |
+| Area | Planned focus |
 | :--- | :--- |
 | 🛡️ **Cybersecurity** | Practical tools and guides that help ordinary people and small businesses stay safe online. |
 | 📈 **Digital marketing** | Lightweight utilities that make everyday marketing simpler, cleaner and measurable. |
 | 🤖 **AI for everyone** | Approachable AI solutions that solve real, ordinary problems — useful, not hype. |
 
-> First repositories land soon and get pinned here as they go public. Star what's useful to you. ⭐
+> We'll publish and pin each repository here when it is ready to use.
 
 ---
 
@@ -59,15 +59,13 @@ The first step is always an **intro call — not a sales pitch.**
 
 ---
 
-## You see it first 🤝
+## For developers and partners
 
-Most people here are **developers** — which means you spot the mess before anyone. The **NIS2 / DORA scramble**. The **AI pilot that never ships**. The **vendor leadership can't say no to**. The project quietly drifting.
+We work alongside developers and technical teams when a client needs additional support with processes, cybersecurity, AI adoption or technology decisions, including in regulated environments.
 
-From your seat you usually can't fix the org, compliance and vendor side of it — and honestly, it's not your job. **It's ours.**
+If an introduction leads to an engagement, any referral reward is agreed with you individually.
 
-Point the right person our way. If it turns into an engagement, there's a **fair thank-you for you** — agreed individually, no fine print. One less mess on your plate; we do what we do best.
-
-**→ Introductions welcome at [info@appsite.sk](mailto:info@appsite.sk)**
+**Introductions: [info@appsite.sk](mailto:info@appsite.sk)**
 
 ---
 
@@ -75,6 +73,6 @@ Point the right person our way. If it turns into an engagement, there's a **fair
 
 **Appsite s. r. o.** · Bratislava, Slovakia
 
-<sub>Technology advisory · cybersecurity · AI adoption · digital marketing — for regulated business and everyday use alike.</sub>
+<sub>Senior technology advisory and delivery for businesses. Open-source tools in development for cybersecurity, digital marketing and everyday AI.</sub>
 
 </div>
